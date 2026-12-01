@@ -5,6 +5,17 @@ version and opens it in your editor. The heading format is parsed by the extensi
 (Version.java) and by the release workflow, so keep it exactly:
 `## Version <version> - <release name> (<YYYY-MM-DD>)`.
 
+## Version 2.10.0-abbbe.3 - Improved release management (2026-12-01)
+
+### Changes
+- Add CI and tag-triggered release workflows
+- Take the extension's version from the pom; add scripts/set-version.sh
+- set-version.sh: refuse non-strict semver before writing anything
+- Use plain version numbers in the release examples
+- Take the build date and release name from the build; move the changelog to CHANGELOG.md
+- set-version.sh: draft the CHANGELOG.md entry and open it in the editor
+- set-version.sh: portable to macOS sed and mktemp
+
 ## Version 2.10.0 - proxy history numbers that survive deleted entries (2026-10-29)
 
 ### Proxy history numbering
